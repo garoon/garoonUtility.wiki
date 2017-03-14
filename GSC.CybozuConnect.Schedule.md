@@ -252,6 +252,11 @@ addFollowToRepeatEvent(event, date, followText)
 <li><b>followText</b><tt> (String)</tt>
 <blockquote>フォロー内容</blockquote>
 </li>
+<h4>Sample</h4>
+<blockquote><pre>
+  {'1', '2017-03-13', 'Hello'}
+</pre>
+</blockquote>
 </ul>
 </blockquote>
 <h3>.facility()</h3>
