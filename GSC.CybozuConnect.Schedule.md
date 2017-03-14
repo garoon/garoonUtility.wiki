@@ -202,6 +202,12 @@ addFollows(follows)
 <ul>
 <li><b>follows</b><tt> (Object/Array)</tt>
 <blockquote>フォロー（の配列）</blockquote>
+<h4>Sample</h4>
+<blockquote><pre>[
+    {'event_id': '1','content': 'myContentA'}, 
+    {'event_id': '2','content': 'myContentB'}
+  ]</pre>
+</blockquote>
 </li>
 </ul>
 <h4>Returns</h4>
@@ -219,6 +225,13 @@ addFollowsToRepeatEvent(follows)
 <ul>
 <li><b>follows</b><tt> (Object/Array)</tt>
 <blockquote>フォロー（の配列）</blockquote>
+<h4>Sample</h4>
+<blockquote><pre>
+[
+  {'event_id': '1', 'date': '2017-03-13', 'content': 'myContentA'}, 
+  {'event_id': '2', 'date': '2017-03-14', 'content': 'myContentB'}
+]</pre>
+</blockquote>
 </li>
 </ul>
 </blockquote>
